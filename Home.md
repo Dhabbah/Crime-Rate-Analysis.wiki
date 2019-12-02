@@ -257,6 +257,45 @@ To answer the above questions Pyspark SQL is very helpful. These questions sound
 
 ![image](image)
 
+The above screenshot shows the months in which the maximum number of crimes have occurred in each year.
+
+![image](image)
+
+The above screenshot shows the occurrence of a maximum category of crime.
+In order to answer the day in which the crime is maximum. We have applied the following query which answers our question.
+
+![image](image)
+
+
+The above query shows us the number of crimes that have occurred at every day of the week per year.
+
+
+The above analysis can help us to answer any questions about the crime data at which year or month or even which day of the week the crime is more or which crime is more.
+
+
+### PySpark Streaming
+
+Pyspark Streaming solves the big problem of dividing our data into different batches according to year and category of the crime and do the analysis or processing on it individually. In the project, we have used pyspark text streaming to generate batches of our main file into years with one type of crime in each batch.
+After generating these batches we read the file through our text stream and generate a dataframe from it. After generating the dataframe we analyze different properties of crime per year and save it in an individual text file to make it user-friendly for the other people.
 
 
 ![image](image)
+
+![image](image)
+
+![image](image)
+
+In the first screenshot, we see that batches of CSV files are created. After that, each CSV file is read through text stream and then a text file is made the contents of which can be shown in the last screenshot.
+
+Below is the system level diagram of it.
+
+![image](image)
+
+Below are some previous queries with a simple analysis.	
+What is the total number of crimes per year
+
+![image](image)
+
+
+
+
