@@ -27,13 +27,13 @@ We have not been able to get any help with this project because we could not fin
 
 # Architecture Diagram and Workflow Diagram
 
-![image](test)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/1.PNG)
 
 # Machine Learning 
 
  Machine Learning is where we can use algorithms to let the system learn from the dataset we have. We have used python to perform these algorithms. Then we used Pyspark to do the same algorithm, which we aim to illustrate in this report. As a result, we found that performing machine learning algorithms in pySpark takes less time during training. We used different kinds of algorithms like Random Forest to train our model. Therefore, we had good accuracy.  Training the model had us to follow some steps. First, we did feature engineering to let the algorithms work. Then we divided the crime dataset into two portions, one is training and the other is testing. Third, we trained our model by using the training part. Consequently, we used the testing part to test the trained model.
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/2.PNG)
 
 # Dataset
 
@@ -66,13 +66,13 @@ We had a goal that we implement our knowledge in analytics and analysis.
 
 - We also developed a simple dashboard using Angular and flask to illustrate the visualization.
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/3.PNG)
 
 # Analysis of data
 
 This dataset has more than a million records as shown below. 
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/4.png)
 
 We have used different ways to feature engineering the dataset. Firstly, removing the features. There were some minor features that were not important and had more than 50% of the data missing; we removed them by getting rid of the columns. Secondly, there were some features had obvious values, such as City. Because the crimes occurred in Kansas City, we completed the missing values of the feature. Third, using a unique category. For example, There are only three types of values in gender, which are male, female and unknown.  Therefore, we filled the null values with the unknown category. Fourthly, We used the mean function to other missing values like the age. Finally, we removed the rest because they were few.
 
@@ -96,53 +96,53 @@ We used two portions here. First, we created a table and loaded the dataset to i
 
 We created the table for the crime dataset using Hive.
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/5.png)
 
 Then, we loaded the dataset.
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/6.png)
 
 ### Part 2:
 
 **First**, illustrating the number of crimes based on their types.
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/7.png)
 
 **Result**
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/8.png)
 
 **Second**, illustrating how many people were involved based on their gender in 2016 and 2018.
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/9.png)
 
 **Result**
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/10.png)
 
 **Third**, illustrating the number of people who were arrested in the Plaza Area.
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/11.png)
 
 **Result**
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/12.png)
 
 **Fourth**, illustrating the number of victims in 2016.
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/13.png)
 
 **Result**
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/14.png)
 
 **Fifth**, illustrating the number of crimes that people were suspected based on their race.
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/15.png)
 
 **Result**
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/16.png)
 
 
 ## Pyspark Implementation
@@ -159,21 +159,21 @@ We performed Analysis on the Data using the robust and speeded up operations via
 
 **Code for Radius Calculation!**
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/17.png)
 
 Functions are written in python but later called using Pyspark UDF.
 UDF maps any kind of function or class to Pyspark implementation without having to modify the code from scratch.
 
 When we run this code, we are prompted to enter the filters. Such as Radius, ZipCode etc:
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/18.png)
 
 We decided to stick to zipcode and not long lat coordinates because they are consistent whereas any other form of location data is subject to redundancy and change.
 
 
 **Result:**
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/19.png)
 
 **Radius as 3 Miles and Zipcode 64119**
 
@@ -181,34 +181,34 @@ Now, this is getting me data for the past 3 months, I can change that and get mu
 
 **Result:**
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/20.png)
 
 Code for the function that we called using UDF
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/21.png)
 
 We now implemented the threshold value for safety spike in the code. We integrated it with the types of crimes and based on these we are finally able to get safety level information to customers for a certain location.
 
 We can check all different type of crimes and their frequency using below code:
 
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/22.png)
 
 Result for this code will be an option to the User where they are free to get statistical results for a certain data or are they want to get it for all the crimes.
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/23.png)
 
 Now our user will select a crime here or enter x as default for all types.
 Once that is done, the code propagates into the next stage. Where it asks the user for the Radius of the area in which the statistical data needs to be generated.
 And giving the ZipCode here like below:
 
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/24.png)
 
 
 We now have results start pouring in on the console as below:
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/25.png)
 
 We can see a few details in all these returning statements:
 - We can see the distance from the epicenter of crime
@@ -225,19 +225,19 @@ Using this we are very confidently able to report the safety or danger level in 
 This resulted in a very accurate depiction of safety levels.
 Below is the Safety index report of <=1000 crimes that happened at 64112 in the last 3 months in a radius of 6 miles:
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/26.png)
 
 We get a Safety level of 60% for this location by looking at the past 6 months worth of data.
 Let us check the same for the past 3 months of data!
 Here we get 61%
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/27.png)
 
 The Complete Code for this implementation is below:
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/28.png)
 
 The Dataset on which this was implemented is Below and will be provided in the Github Repository!
 
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/29.png)
