@@ -255,16 +255,16 @@ The time analysis (Year, Month, Week) is done through Pyspark SQL. To elaborate 
 To answer the above questions Pyspark SQL is very helpful. These questions sound very important but on the other hand the answer to these questions can easily be achieved by applying simple queries. 
 
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/raw/master/Documentation/images/30.png)
 
 The above screenshot shows the months in which the maximum number of crimes have occurred in each year.
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/raw/master/Documentation/images/31.png)
 
 The above screenshot shows the occurrence of a maximum category of crime.
 In order to answer the day in which the crime is maximum. We have applied the following query which answers our question.
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/raw/master/Documentation/images/32.png)
 
 
 The above query shows us the number of crimes that have occurred at every day of the week per year.
@@ -279,36 +279,36 @@ Pyspark Streaming solves the big problem of dividing our data into different bat
 After generating these batches we read the file through our text stream and generate a dataframe from it. After generating the dataframe we analyze different properties of crime per year and save it in an individual text file to make it user-friendly for the other people.
 
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/raw/master/Documentation/images/33.png)
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/raw/master/Documentation/images/34.png)
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/raw/master/Documentation/images/35.png)
 
 In the first screenshot, we see that batches of CSV files are created. After that, each CSV file is read through text stream and then a text file is made the contents of which can be shown in the last screenshot.
 
 Below is the system level diagram of it.
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/raw/master/Documentation/images/36.png)
 
 Below are some previous queries with a simple analysis.	
 
 What is the total number of crimes per year
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/raw/master/Documentation/images/37.png)
 
 
 Counting the females who have been the victims of crimes.
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/raw/master/Documentation/images/38.png)
 
 Analysis of crime which involved minors.
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/raw/master/Documentation/images/39.png)
 
 Average analysis of crimes per year
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/raw/master/Documentation/images/40.png)
 
 
 # Analytics Implementation
@@ -316,29 +316,29 @@ Average analysis of crimes per year
 One of our implementations is the analytics part. We have done some machine learning algorithms on our dataset. For instance, Random Forest, which is for classification, was used to train our model. We also performed Naive Bayes and implemented Decision tree, which gave us better results.
 We first imported the libraries we needed and loaded the dataset in SparkContext.
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/raw/master/Documentation/images/41.png)
 
 Then we used vector assembler for feature columns.
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/raw/master/Documentation/images/42.png)
 
 Next, we split the dataset into to parts, 70% for training and 30% for testing.
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/raw/master/Documentation/images/43.png)
 
 Finally, we have implemented the following algorithms:
 
 **1. Random Forest**
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/raw/master/Documentation/images/44.png)
 
 **2. Naive Bayes**
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/raw/master/Documentation/images/45.png)
 
 **3. Decision Tree**
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/raw/master/Documentation/images/46.png)
 
 We found out that Decision Tree gave use more accuracy than the rest while we were expecting to have better accuracy using Random Forest.
 
@@ -346,14 +346,14 @@ We found out that Decision Tree gave use more accuracy than the rest while we we
 
 Some Simple visualization code has been implemented on flask which shows the locations of crimes on google maps. 
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/raw/master/Documentation/images/47.png)
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/raw/master/Documentation/images/48.png)
 
 **Result** 
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/raw/master/Documentation/images/49.png)
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/raw/master/Documentation/images/50.png)
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/raw/master/Documentation/images/51.png)
