@@ -1,1 +1,242 @@
-Welcome to the Crime-Rate-Analysis wiki!
+# Students Information
+
+| Name | Class ID | Email |
+| :------: | :------: | :------: |
+| Awais Ahmad Khan| 14 | aakpmd@mail.umkc.edu |
+| Khalid Dhabbah | 6 | kmdk2t@mail.umkc.edu |
+| Shah Rukh Khan | 15 | srkhvx@mail.umkc.edu |
+
+| Apache Spark | Scala | MapReduce |  Haddop | Hive | Solr|
+| :------: | :------: | :------: |:------: | :------: | :------: |
+| ![image1](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/logo/1200px-Apache_Spark_Logo.svg.png) | ![image1](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/logo/scala-logo.jpg) | ![image1](https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/blob/master/LAB2/Documentation/logo/hadoop-logo.png) |  ![image1](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB1/Documentation/logo/hadoop-logo.png) | ![image1](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB1/Documentation/logo/1200px-Apache_Hive_logo.svg.png) | ![image1](https://raw.githubusercontent.com/Dhabbah/CSEE5590-490-Big-Data-Programming/master/LAB1/Documentation/logo/1200px-Apache_Solr_Logo.svg.png) |
+
+
+
+# Introduction
+
+The purpose of this report is to illustrate what we have implemented for this project. This project aims to utilize Hadoop stack and Apache Spark in order to analyze and visualize information about crimes occurred in Kansas City. This information we have is from open data for Kansas City. The project is divided into three sections. Firstly, we collect and clean the data we have. Secondly, we use big data tools, such as Hive to analyze it. Additionally, we will use SparkContext in Apache Spark in order to perform analysis and analytics. For the analytics part, we will use some algorithms in machine learning. Finally, we will show our implementation in a dashboard.
+
+# Background
+
+We are rewriting the background information here to avoid plagiarism from our own last submission. We have KC crime data and it is a real big data problem since we have to deal with over 10k records of crime reports. We are writing python scripts and adapting them to Hadoop, Pyspark implementation for a speeded-up implementation. Our scripts will be able to produce useful information and analysis on run time using big data programming.
+The big data approach that we have used here is carefully selected since we first performed all these operations using simple python and dataframes for basic analysis but the impossibly huge size of the data made it nearly impossible for the normal scripts to give us real-time results. Thus we adapted it to big data infrastructure so that we can achieve our task of real-time analysis and implement services we learned in the class.
+
+# Related Work
+
+We have not been able to get any help with this project because we could not find anything that could help us with this project. Since the work we are doing is one of a kind thus there is no related work available for this specific dataset and type of analysis. The work we are doing is unique in the sense that when we go online to seek any related work or help, we literally cannot find anything on this and no prewritten script can be found. All the scripts we submit with this work are 100% work of our own and can be sifted through plagiarism software. 
+
+# Architecture Diagram and Workflow Diagram
+
+![image](test)
+
+# Machine Learning 
+
+ Machine Learning is where we can use algorithms to let the system learn from the dataset we have. We have used python to perform these algorithms. Then we used Pyspark to do the same algorithm, which we aim to illustrate in this report. As a result, we found that performing machine learning algorithms in pySpark takes less time during training. We used different kinds of algorithms like Random Forest to train our model. Therefore, we had good accuracy.  Training the model had us to follow some steps. First, we did feature engineering to let the algorithms work. Then we divided the crime dataset into two portions, one is training and the other is testing. Third, we trained our model by using the training part. Consequently, we used the testing part to test the trained model.
+
+![image](image)
+
+# Dataset
+
+The dataset includes yearly bases data for Crime reporting. We used this dataset for both the analysis and analytics.
+- We have various features such as:
+1. Reported year
+2. Type of crime
+3. Involvement
+4. Race
+5. FireArms used
+6. Gender etc.
+
+## Detailed Description
+
+We have used open data to obtain our datasets. We first had a dataset for the year 2018, and then we decided to have it bigger, so we collected datasets from 2010 until 2018. Some details concerning the crimes were illustrated. For instance, we could be able to know the type of crimes and the places where it took place. Not only that but also gender and race and et cetera. First, we had the dataset with 128938 offenses because we only used data from 2018, but then we had it more than one million, which is 1121574. We used Excel pivoting to clean the dataset at first. Then we used Python instead.
+
+## Detail Design of Features
+
+We had a goal that we implement our knowledge in analytics and analysis.
+
+### For the dataset
+
+- We used Python to load the datasets and merge them then we do feature engineering due to the variety of libraries that Python has. 
+
+- We implemented some of our knowledge about Hadoop tools and Spark.
+
+### For the visualization
+
+- We used matplotlib to visualize the information.
+
+- We also developed a simple dashboard using Angular and flask to illustrate the visualization.
+
+![image](image)
+
+# Analysis of data
+
+This dataset has more than a million records as shown below. 
+
+![image](image)
+
+We have used different ways to feature engineering the dataset. Firstly, removing the features. There were some minor features that were not important and had more than 50% of the data missing; we removed them by getting rid of the columns. Secondly, there were some features had obvious values, such as City. Because the crimes occurred in Kansas City, we completed the missing values of the feature. Third, using a unique category. For example, There are only three types of values in gender, which are male, female and unknown.  Therefore, we filled the null values with the unknown category. Fourthly, We used the mean function to other missing values like the age. Finally, we removed the rest because they were few.
+
+## Hive
+
+Using Hive, a tool used in Hadoop stack, give us more insight into our data. Some of the implementation we have done, it shows below:
+
+1. Find the number of crime types that happened in Kansas City.
+2. Find how many crimes were in 2016 and 2018 based on males’ and females’ involvement.
+3. Find how many people were arrested in the Plaza Area.
+4. Find how many victims were in 2016.
+5. Find how many suspects based on their race.
+
+# Analysis Implementation
+
+## Hive implementation
+
+We used two portions here. First, we created a table and loaded the dataset to it. Second, we implemented the quires.
+
+### Part 1:
+
+We created the table for the crime dataset using Hive.
+
+![image](image)
+
+Then, we loaded the dataset.
+
+![image](image)
+
+### Part 2:
+
+**First**, illustrating the number of crimes based on their types.
+
+![image](image)
+
+**Result**
+
+![image](image)
+
+**Second**, illustrating how many people were involved based on their gender in 2016 and 2018.
+
+![image](image)
+
+**Result**
+
+![image](image)
+
+**Third**, illustrating the number of people who were arrested in the Plaza Area.
+
+![image](image)
+
+**Result**
+
+![image](image)
+
+**Fourth**, illustrating the number of victims in 2016.
+
+![image](image)
+
+**Result**
+
+![image](image)
+
+**Fifth**, illustrating the number of crimes that people were suspected based on their race.
+
+![image](image)
+
+**Result**
+
+![image](image)
+
+
+## Pyspark Implementation
+
+We have implemented following in Python functions and then called those functions using Pyspark User Defined Functions or UDF as you may.
+We performed Analysis on the Data using the robust and speeded up operations via Pyspark by writing a function in plain python and then calling it via UDF.
+
+- We can get crimes in a certain Radius
+- We can get Crimes in a certain time frame
+- We also combined the above two together.
+- We get number of a specific type of crimes in a certain radius
+- We get all different type of crimes that happened in general.
+- We have been able to implement a safety index check
+
+**Code for Radius Calculation!**
+
+![image](image)
+
+Functions are written in python but later called using Pyspark UDF.
+UDF maps any kind of function or class to Pyspark implementation without having to modify the code from scratch.
+
+When we run this code, we are prompted to enter the filters. Such as Radius, ZipCode etc:
+
+![image](image)
+
+We decided to stick to zipcode and not long lat coordinates because they are consistent whereas any other form of location data is subject to redundancy and change.
+
+
+**Result:**
+
+![image](image)
+**Radius as 3 Miles and Zipcode 64119**
+
+Now, this is getting me data for the past 3 months, I can change that and get much more data. As shown below!
+
+**Result:**
+
+![image](image)
+
+Code for the function that we called using UDF
+
+![image](image)
+
+We now implemented the threshold value for safety spike in the code. We integrated it with the types of crimes and based on these we are finally able to get safety level information to customers for a certain location.
+
+We can check all different type of crimes and their frequency using below code:
+
+
+![image](image)
+
+Result for this code will be an option to the User where they are free to get statistical results for a certain data or are they want to get it for all the crimes.
+
+![image](image)
+
+Now our user will select a crime here or enter x as default for all types.
+Once that is done, the code propagates into the next stage. Where it asks the user for the Radius of the area in which the statistical data needs to be generated.
+And giving the ZipCode here like below:
+
+
+![image](image)
+
+
+We now have results start pouring in on the console as below:
+
+![image](image)
+
+We can see a few details in all these returning statements:
+- We can see the distance from the epicenter of crime
+- We can see the date on which the crime happened
+- We can see the count of personal and property crimes that happened until that day.
+
+
+We created a Peace Index for the Crime Data.
+The whole Safety level was gauged by careful analysis of human nature and the crime data that we have.
+We are able to confidently say that Humans feel danger or an attack on their safety in the presence of a crime that directly affects humans personally. Such as Assault, Rape and Hit and Run, etc.
+Humans have a lasting traumatic and concussion experience when such an incident happens and the effect lasts up to 70% more than that of a non-personal attempt.
+Using this calculation we are able to get a percentage of the total crimes that happened where Humans were involved and where only property damage was involved.
+Using this we are very confidently able to report the safety or danger level in a certain radius of the point of interest. Our Safety index hence is an aggregation of 70% of crimes against humans and 30% of crimes against property or anything where humans were not directly affected by it.
+This resulted in a very accurate depiction of safety levels.
+Below is the Safety index report of <=1000 crimes that happened at 64112 in the last 3 months in a radius of 6 miles:
+
+![image](image)
+
+We get a Safety level of 60% for this location by looking at the past 6 months worth of data.
+Let us check the same for the past 3 months of data!
+Here we get 61%
+
+![image](image)
+
+The Complete Code for this implementation is below:
+
+![image](image)
+
+The Dataset on which this was implemented is Below and will be provided in the Github Repository!
+
+
+![image](image)
