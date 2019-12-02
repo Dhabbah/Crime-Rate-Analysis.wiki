@@ -112,6 +112,8 @@ Then, we loaded the dataset.
 
 ![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/8.png)
 
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/v1.PNG)
+
 **Second**, illustrating how many people were involved based on their gender in 2016 and 2018.
 
 ![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/9.png)
@@ -119,6 +121,10 @@ Then, we loaded the dataset.
 **Result**
 
 ![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/10.png)
+
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/v2-1.PNG)
+
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/v2-2.PNG)
 
 **Third**, illustrating the number of people who were arrested in the Plaza Area.
 
@@ -128,6 +134,8 @@ Then, we loaded the dataset.
 
 ![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/12.png)
 
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/v3.PNG)
+
 **Fourth**, illustrating the number of victims in 2016.
 
 ![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/13.png)
@@ -136,6 +144,8 @@ Then, we loaded the dataset.
 
 ![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/14.png)
 
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/v4.PNG)
+
 **Fifth**, illustrating the number of crimes that people were suspected based on their race.
 
 ![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/15.png)
@@ -143,6 +153,8 @@ Then, we loaded the dataset.
 **Result**
 
 ![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/16.png)
+
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/v5.PNG)
 
 
 ## Pyspark Implementation
@@ -242,6 +254,35 @@ The Dataset on which this was implemented is Below and will be provided in the G
 
 ![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/29.png)
 
+
+## Cassandra CQL Analysis
+
+We also performed CQL Queries on our Dataset to get some valuable insight into the data.
+We first created a Workspace in Cassandra:
+
+![image](image)
+
+Then we created a Table for the Massive Data:
+
+
+![image](image)
+
+We then copy our data into this table:
+
+
+![image](image)
+
+After we are done, we visualize our data to see if we have the table ready:
+
+
+![image](image)
+
+Now comes the analysis:
+We can get all reportings for a specific type of crime: Say 501
+
+![image](image)
+
+![image](image)
 ## Pyspark SQLContext
 
 The time analysis (Year, Month, Week) is done through Pyspark SQL. To elaborate on the time analysis we can focus on the following points.
@@ -371,15 +412,20 @@ Spark Stream helps us to achieve fast processing. In our project spark streaming
 
 1. Gathering and cleaning more data in order to have big data was done by Khalid Dhabbah (6) 100 %.
 
-2. Implementing quires in Hive with its visualization was done by Khalid Dhabbah (6) - 100%.
+2. Implementing queries in Hive with its visualization was done by Khalid Dhabbah (6) - 100%.
 
 3. Pyspark implementation was done by Shah Rukh Khan (15) - 100%.
 
-4. Pyspark SQL Context with time analysis done by Awais Ahmad Khan (14) - 100%
+4. Cassandra CQL Implementation was done by Shah Rukh Khan (15) - 100%.
 
-5. Pyspark Text Streaming and analysis on batched data done by Awais Ahmad Khan (14). 100%
+5. Pyspark SQL Context with time analysis done by Awais Ahmad Khan (14) - 100%
 
-6. Some visualization of data and its analysis queries were done by Awais (14) - 100%
+6. Pyspark Text Streaming and analysis of batched data done by Awais Ahmad Khan (14). 100%
+
+7. Some visualization of data and its analysis queries were done by Awais (14) - 100%
+
+8. Data Analytics was done by Khalid Dhabbah (6) - 100%
+
 
 # Issues and Concerns
 
