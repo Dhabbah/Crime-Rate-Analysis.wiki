@@ -295,20 +295,20 @@ Below are some previous queries with a simple analysis.
 
 What is the total number of crimes per year
 
-![image](https://github.com/Dhabbah/Crime-Rate-Analysis/raw/master/Documentation/images/37.png)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/raw/master/Documentation/images/37.jpg)
 
 
 Counting the females who have been the victims of crimes.
 
-![image](https://github.com/Dhabbah/Crime-Rate-Analysis/raw/master/Documentation/images/38.png)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/raw/master/Documentation/images/38.jpg)
 
 Analysis of crime which involved minors.
 
-![image](https://github.com/Dhabbah/Crime-Rate-Analysis/raw/master/Documentation/images/39.png)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/raw/master/Documentation/images/39.jpg)
 
 Average analysis of crimes per year
 
-![image](https://github.com/Dhabbah/Crime-Rate-Analysis/raw/master/Documentation/images/40.png)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/raw/master/Documentation/images/40.jpg)
 
 
 # Analytics Implementation
@@ -357,3 +357,71 @@ Some Simple visualization code has been implemented on flask which shows the loc
 ![image](https://github.com/Dhabbah/Crime-Rate-Analysis/raw/master/Documentation/images/50.png)
 
 ![image](https://github.com/Dhabbah/Crime-Rate-Analysis/raw/master/Documentation/images/51.png)
+
+
+# Conclusion
+To conclude, this project has many phases starting with cleaning the dataset and ending with doing analysis and analytics. For Hive,  SQL context, and the time analysis, we can say that a lot of answers can be achieved by only doing the yearly, monthly and weekly analysis. Simple queries can help us achieve major milestones which can not only help us take precautions regarding those crimes but also help us to eradicate crimes using these data. In addition, by training a model with different algorithms, it gave us a better choice for the best algorithm. Then  we were able to predict the crime that firearms were used
+
+# Future Work
+
+For future perspective, we have data that focuses on the time at which the crime has occurred. The analysis of these times of the day can help us to predict and analyze which part of the day the crime rate is more. 
+Spark Stream helps us to achieve fast processing. In our project spark streaming has helped us to develop different data sets which can not only be used by other data scientist but also help us to focus only on specific crimes rather than on whole datasets.
+
+# Team Contribution
+
+1. Gathering and cleaning more data in order to have big data was done by Khalid Dhabbah (6) 100 %.
+
+2. Implementing quires in Hive with its visualization was done by Khalid Dhabbah (6) - 100%.
+
+3. Pyspark implementation was done by Shah Rukh Khan (15) - 100%.
+
+4. Pyspark SQL Context with time analysis done by Awais Ahmad Khan (14) - 100%
+
+5. Pyspark Text Streaming and analysis on batched data done by Awais Ahmad Khan (14). 100%
+
+6. Some visualization of data and its analysis queries were done by Awais (14) - 100%
+
+# Issues and Concerns
+
+Some of the issues which we faced during the development of our projects are:
+
+- The project in itself is really big having multiple applications in it. It is really hard to choose which application to pick and which to skip and most of them are integrated with each other.
+
+- The datasets are picked from sites which are mostly consistent but small inconsistencies created big issues when loading in the code for generating tables and queries.
+
+- Time constraint is another issue which has caused us to skip multiple analysis which could have been done to increase the efficiency of our work.
+
+- Integration of multiple codes together involving machine learning and other pyspark modules.
+
+
+References
+[1]. KCPD Crime Data 2018: https://data.kcmo.org/Crime/KCPD-Crime-Data-2018/dmjw-d28i/data.
+
+[2]. Pandas.DataFrame.dropna: https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.dropna.html
+
+[3]. Drop Rows with NAN/ NA: http://www.datasciencemadesimple.com/drop-rows-with-nan-na-drop-missing-value-in-pandas-python-2/
+
+[4]. Pandas.DatetimeIndex: https://pandas.pydata.org/pandas-docs/version/0.23.4/generated/pandas.DatetimeIndex.html
+
+[5]. Pivot Tables: https://www.excel-easy.com/data-analysis/pivot-tables.html
+
+[6]. Apache-hive: https://mapr.com/products/apache-hive/
+
+[7]. Using Hive to perform some queries: https://github.com/Dhabbah/CSEE5590-490-Big-Data-Programming/wiki/ICP4
+
+[8]. Numpy queries on Dataframes. https://docs.scipy.org/doc/numpy/reference/arrays.indexing.html
+
+[9]. DSTREAMS examples https://gokhanatil.com/2018/04/pyspark-examples-5-discretized-streams-dstreams.html
+
+[10]. Dataframe and RDDs https://medium.com/@xuweimdm/how-to-make-a-dataframe-from-rdd-in-pyspark-c34f2888ea8
+
+[11]. Pyspark SQL modules. https://spark.apache.org/docs/2.1.0/api/python/pyspark.sql.html
+
+[12]. User Defined Functions . https://docs.databricks.com/spark/latest/spark-sql/udf-python.html
+
+[13]. SQL Aggregate functions. https://www.w3resource.com/sql/aggregate-functions/Max-with-group-by.php
+
+[14]. New Column operations on dataframes. https://stackoverflow.com/questions/33681487/how-do-i-add-a-new-column-to-a-spark-dataframe-using-pyspark
+
+[15]. Conversion of dataframe to python lists. https://stackoverflow.com/questions/38610559/convert-spark-dataframe-column-to-python-list
+
