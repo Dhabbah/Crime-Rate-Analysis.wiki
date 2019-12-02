@@ -292,10 +292,68 @@ Below is the system level diagram of it.
 ![image](image)
 
 Below are some previous queries with a simple analysis.	
+
 What is the total number of crimes per year
 
 ![image](image)
 
 
+Counting the females who have been the victims of crimes.
+
+![image](image)
+
+Analysis of crime which involved minors.
+
+![image](image)
+
+Average analysis of crimes per year
+
+![image](image)
 
 
+# Analytics Implementation
+
+One of our implementations is the analytics part. We have done some machine learning algorithms on our dataset. For instance, Random Forest, which is for classification, was used to train our model. We also performed Naive Bayes and implemented Decision tree, which gave us better results.
+We first imported the libraries we needed and loaded the dataset in SparkContext.
+
+![image](image)
+
+Then we used vector assembler for feature columns.
+
+![image](image)
+
+Next, we split the dataset into to parts, 70% for training and 30% for testing.
+
+![image](image)
+
+Finally, we have implemented the following algorithms:
+
+**1. Random Forest**
+
+![image](image)
+
+**2. Naive Bayes**
+
+![image](image)
+
+**3. Decision Tree**
+
+![image](image)
+
+We found out that Decision Tree gave use more accuracy than the rest while we were expecting to have better accuracy using Random Forest.
+
+### Simple Visualization on Flask
+
+Some Simple visualization code has been implemented on flask which shows the locations of crimes on google maps. 
+
+![image](image)
+
+![image](image)
+
+**Result** 
+
+![image](image)
+
+![image](image)
+
+![image](image)
