@@ -394,7 +394,8 @@ Some of the issues which we faced during the development of our projects are:
 - Integration of multiple codes together involving machine learning and other pyspark modules.
 
 
-References
+# References
+
 [1]. KCPD Crime Data 2018: https://data.kcmo.org/Crime/KCPD-Crime-Data-2018/dmjw-d28i/data.
 
 [2]. Pandas.DataFrame.dropna: https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.dropna.html
