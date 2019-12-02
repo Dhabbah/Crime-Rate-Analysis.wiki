@@ -241,3 +241,22 @@ The Dataset on which this was implemented is Below and will be provided in the G
 
 
 ![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/29.png)
+
+## Pyspark SQLContext
+
+The time analysis (Year, Month, Week) is done through Pyspark SQL. To elaborate on the time analysis we can focus on the following points.
+
+1. How many crimes have occurred every year.
+2. Is the number of crimes increased or decreased in the last decade.
+3. In which month the number of crimes is more per year.
+4. What is the frequency of crimes at specific days of the week.
+5. Are the crimes more during the weekend or during the weekdays.
+
+To answer the above questions Pyspark SQL is very helpful. These questions sound very important but on the other hand the answer to these questions can easily be achieved by applying simple queries. 
+
+
+![image](image)
+
+
+
+![image](image)
