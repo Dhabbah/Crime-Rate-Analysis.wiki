@@ -174,6 +174,7 @@ We decided to stick to zipcode and not long lat coordinates because they are con
 **Result:**
 
 ![image](image)
+
 **Radius as 3 Miles and Zipcode 64119**
 
 Now, this is getting me data for the past 3 months, I can change that and get much more data. As shown below!
