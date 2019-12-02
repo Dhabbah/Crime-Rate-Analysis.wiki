@@ -260,29 +260,40 @@ The Dataset on which this was implemented is Below and will be provided in the G
 We also performed CQL Queries on our Dataset to get some valuable insight into the data.
 We first created a Workspace in Cassandra:
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/c1.png)
 
 Then we created a Table for the Massive Data:
 
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/c2.png)
 
 We then copy our data into this table:
 
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/c3.png)
 
 After we are done, we visualize our data to see if we have the table ready:
 
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/c4.png)
 
 Now comes the analysis:
 We can get all reportings for a specific type of crime: Say 501
 
-![image](image)
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/c5.png)
 
-![image](image)
+We can count the type of crimes:
+
+
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/c6.png)
+
+We can also see the total number of arrests!
+
+![image](https://github.com/Dhabbah/Crime-Rate-Analysis/blob/master/Documentation/images/c7.png)
+
+Cassandra is very fast and gives us good and quick enough analysis of the huge data and lives up to its good name
+
+
 ## Pyspark SQLContext
 
 The time analysis (Year, Month, Week) is done through Pyspark SQL. To elaborate on the time analysis we can focus on the following points.
