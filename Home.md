@@ -1,4 +1,4 @@
-A group project was developed by 
+Crime Rate Analysis is a group project was done by 
 1.	**Khalid Dhabbah**
 2.	Awais Ahmad Khan
 3.	Shah Rukh Khan
