@@ -1,10 +1,8 @@
-# Students Information
+A group project was developed by 
+1.	**Khalid Dhabbah**
+2.	Awais Ahmad Khan
+3.	Shah Rukh Khan
 
-| Name | Class ID | Email |
-| :------: | :------: | :------: |
-| Awais Ahmad Khan| 14 | aakpmd@mail.umkc.edu |
-| Khalid Dhabbah | 6 | kmdk2t@mail.umkc.edu |
-| Shah Rukh Khan | 15 | srkhvx@mail.umkc.edu |
 
 | Apache Spark | Scala | MapReduce |  Haddop | Hive | Cassandra |
 | :------: | :------: | :------: |:------: | :------: | :------: |
